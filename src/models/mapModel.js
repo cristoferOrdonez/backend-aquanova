@@ -6,7 +6,7 @@ const getBlocksAndLots = async (neighborhoodId) => {
     let query = `
         SELECT 
             b.id AS block_id, b.code AS block_code, b.geom_path AS block_geom, b.label_position,
-            l.id AS lot_id, l.number, l.number AS display_id, l.status, l.property_state, l.water_meter_code, l.cadastral_id,
+            l.id AS lot_id, l.number, l.number AS display_id, l.status, l.water_meter_code, l.cadastral_id,
             l.area_m2, l.svg_path, l.centroid, l.version,
             n.metadata AS neighborhood_metadata
         FROM blocks b

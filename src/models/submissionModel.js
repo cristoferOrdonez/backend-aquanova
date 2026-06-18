@@ -26,6 +26,8 @@ const SubmissionModel = {
         const query = `
             SELECT 
                 s.id, 
+                s.lot_id,
+                s.user_id,
                 s.responses, 
                 s.location_lat, 
                 s.location_lng,
